@@ -2,7 +2,7 @@ function Footer() {
   return (
     <footer className="footer">
       <div className="container">
-        <p>&copy; 2024 Personal Website. All rights reserved.</p>
+        <p>&copy; 2025 Personal Website. All rights reserved.</p>
       </div>
     </footer>
   )

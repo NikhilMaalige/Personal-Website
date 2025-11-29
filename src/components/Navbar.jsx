@@ -42,7 +42,7 @@ function Navbar() {
     <nav className="navbar" ref={navRef}>
       <div className="nav-container">
         <div className="nav-logo">
-          <Link to="/" onClick={closeMenu}>My Portfolio</Link>
+          <Link to="/" onClick={closeMenu}>Nikhil Maalige</Link>
         </div>
         <ul className={`nav-menu ${isMenuOpen ? 'active' : ''}`}>
           <li><Link to="/" className={isActive('/') ? 'active' : ''} onClick={closeMenu}>Home</Link></li>

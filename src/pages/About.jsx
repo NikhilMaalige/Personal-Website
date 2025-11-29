@@ -4,7 +4,8 @@ function About() {
       <section className="page-header">
         <div className="container">
           <h1>About Me</h1>
-          <p className="page-subtitle">Get to know who I am</p>
+          <p className="page-subtitle">Nikhil Maalige</p>
+          <p className="page-subtitle">Engineer | Programmer | Problem Solver</p>
         </div>
       </section>
 
@@ -14,23 +15,20 @@ function About() {
             <div className="text-content">
               <h2>Introduction</h2>
               <p>
-                [Your introduction text here. This is placeholder content that you can replace with your own information. 
-                Share your background, where you're from, and what drives you.]
+                Welcome to my personal website! I'm Nikhil Maalige, an aspiring engineer and programmer with a passion for leveraging technology to solve real-world problems. Through this site, I aim to showcase my academic background, technical skills, projects, and achievements. Thank you for visiting!
               </p>
 
               <h2>Background</h2>
               <p>
-                [Add information about your background here. Include details about your upbringing, 
-                early interests, and what led you to your current path.]
+                I am currently a junior at Bergen County Academies, where I have been honing my skills in engineering and computer science. My journey in technology began at a young age, and over the years, I have developed a strong foundation in programming languages, software development, and problem-solving techniques. I am constantly seeking new challenges and opportunities to grow both personally and professionally.
               </p>
 
               <h2>Interests & Hobbies</h2>
               <p>
-                [Describe your interests and hobbies. What do you enjoy doing in your free time? 
-                What activities or topics excite you?]
+                Beyond academics and technology, I enjoy playing the saxophone and listening to music. These creative outlets provide a balance to my technical pursuits and inspire me to think outside the box.
               </p>
 
-              <h2>Values & Philosophy</h2>
+              {/* <h2>Values & Philosophy</h2>
               <p>
                 [Share your core values and personal philosophy. What principles guide your decisions 
                 and how you approach life and work?]
@@ -40,7 +38,7 @@ function About() {
               <p>
                 [Outline your personal goals and aspirations. Where do you see yourself in the future, 
                 and what are you working towards?]
-              </p>
+              </p> */}
             </div>
           </div>
         </div>

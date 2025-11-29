@@ -5,7 +5,7 @@ function Home() {
     <>
       <section className="hero">
         <div className="hero-content">
-          <h1>Welcome to My Personal Website</h1>
+          <h1>Welcome to Nikhil Maalige's Personal Website</h1>
           <p className="hero-subtitle">Showcasing my accomplishments, projects, and journey</p>
           <div className="hero-buttons">
             <Link to="/about" className="btn btn-primary">Learn More About Me</Link>
@@ -21,32 +21,32 @@ function Home() {
             <div className="card">
               <h3>About Me</h3>
               <p>Learn about my background, interests, and personal journey.</p>
-              <Link to="/about" className="card-link">View Page →</Link>
+              <Link to="/about" className="card-link">View Page</Link>
             </div>
             <div className="card">
               <h3>Career Interest</h3>
               <p>Discover my professional aspirations and career goals.</p>
-              <Link to="/career-interest" className="card-link">View Page →</Link>
+              <Link to="/career-interest" className="card-link">View Page</Link>
             </div>
             <div className="card">
               <h3>Engineering Projects</h3>
               <p>Explore the technical projects I've worked on.</p>
-              <Link to="/engineering-projects" className="card-link">View Page →</Link>
+              <Link to="/engineering-projects" className="card-link">View Page</Link>
             </div>
             <div className="card">
               <h3>Competitions</h3>
               <p>See my participation and achievements in various competitions.</p>
-              <Link to="/competitions" className="card-link">View Page →</Link>
+              <Link to="/competitions" className="card-link">View Page</Link>
             </div>
             <div className="card">
               <h3>Knowledge/Skills</h3>
               <p>Overview of my technical skills and expertise.</p>
-              <Link to="/knowledge-skills" className="card-link">View Page →</Link>
+              <Link to="/knowledge-skills" className="card-link">View Page</Link>
             </div>
             <div className="card">
               <h3>Education</h3>
               <p>My academic background and educational achievements.</p>
-              <Link to="/education" className="card-link">View Page →</Link>
+              <Link to="/education" className="card-link">View Page</Link>
             </div>
           </div>
         </div>

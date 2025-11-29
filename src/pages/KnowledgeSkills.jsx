@@ -13,33 +13,28 @@ function KnowledgeSkills() {
           <div className="content-wrapper">
             <div className="text-content">
               <h2>Technical Skills</h2>
-              <p>
+              {/* <p>
                 [List your technical skills here. You can organize them by category such as programming languages, 
                 software tools, frameworks, etc.]
-              </p>
+              </p> */}
 
               <div className="skills-category">
                 <h3>Programming Languages</h3>
                 <p>
-                  [List programming languages you know and your proficiency level in each.]
+                  Proficient - Python, Java, C, JavaScript <br />
+                  Familiar - HTML, CSS <br />
+                  Learning - Scheme
                 </p>
               </div>
 
               <div className="skills-category">
                 <h3>Software & Tools</h3>
                 <p>
-                  [List software applications, development tools, and platforms you're familiar with.]
+                  React JS, Node.js, Git, Fusion 360, Express.js, MongoDB
                 </p>
               </div>
 
-              <div className="skills-category">
-                <h3>Frameworks & Libraries</h3>
-                <p>
-                  [List frameworks, libraries, and technologies you've worked with.]
-                </p>
-              </div>
-
-              <h2>Soft Skills</h2>
+              {/* <h2>Soft Skills</h2>
               <p>
                 [Describe your soft skills such as communication, teamwork, problem-solving, leadership, etc.]
               </p>
@@ -53,7 +48,7 @@ function KnowledgeSkills() {
               <p>
                 [Share what you're currently learning or skills you're developing. Show your commitment to growth 
                 and staying current in your field.]
-              </p>
+              </p> */}
             </div>
           </div>
         </div>

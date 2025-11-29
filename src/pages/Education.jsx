@@ -14,18 +14,16 @@ function Education() {
             <div className="text-content">
               <h2>Academic History</h2>
               <p>
-                [Add your educational background here. Include degrees, institutions, dates, and relevant details.]
               </p>
 
               <div className="education-item">
-                <h3>Degree/Program 1</h3>
+                <h3>Bergen County Academies</h3>
                 <p>
-                  [Institution name, degree type, field of study, graduation date (or expected), 
-                  GPA if relevant, and any honors or distinctions.]
+                  Current Junior at Bergen County Academies, expected graduation in 2027.
                 </p>
               </div>
 
-              <div className="education-item">
+              {/* <div className="education-item">
                 <h3>Degree/Program 2</h3>
                 <p>
                   [Institution name, degree type, field of study, graduation date (or expected), 
@@ -53,7 +51,7 @@ function Education() {
               <h2>Certifications & Additional Training</h2>
               <p>
                 [List any professional certifications, online courses, workshops, or additional training you've completed.]
-              </p>
+              </p> */}
             </div>
           </div>
         </div>
